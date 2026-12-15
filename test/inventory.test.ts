@@ -125,7 +125,7 @@ test('react-navigation: screens, linking paths and Info.plist scheme', () => {
   assert.equal(profile?.exampleUrl, 'demoapp://user/<id>');
   assert.ok(profile?.packages.includes('react-native-mmkv'));
   assert.equal(inv.routes.find((r) => r.screenName === 'Home')?.file, 'src/screens/Home.tsx');
-  assert.equal(inv.modules.find((m) => m.package === 'react-native-mmkv')?.swiftui, 'UserDefaults');
+  assert.equal(inv.modules.find((m) => m.package === 'react-native-mmkv')?.swiftui, 'UserDefaults / @AppStorage');
 });
 
 test('no scheme warns about Maestro', () => {
