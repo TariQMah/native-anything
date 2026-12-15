@@ -202,5 +202,10 @@ test('helpers: loose json, imports, literals, slugs, module table', () => {
   assert.equal(lookupModule('@react-native-firebase/auth')?.swiftui, 'Firebase iOS SDK (SPM)');
   assert.equal(lookupModule('@react-navigation/elements')?.effort, 'medium');
   assert.equal(lookupModule('expo-sqlite/kv-store')?.swiftui.includes('SwiftData'), true);
-  assert.equal(lookupModule('expo-widgets')?.effort, 'hard'); assert.equal(lookupModule('expo-network')?.effort, 'easy'); assert.equal(lookupModule('expo-speech')?.effort, 'easy'); assert.equal(lookupModule('react-native-track-player')?.effort, 'hard'); assert.equal(lookupModule('@notifee/react-native')?.effort, 'medium'); assert.equal(lookupModule('left-pad'), undefined);
+  assert.equal(lookupModule('expo-widgets')?.effort, 'hard');
+  assert.equal(lookupModule('expo-network')?.effort, 'easy');
+  assert.equal(lookupModule('expo-speech')?.effort, 'easy');
+  assert.equal(lookupModule('react-native-track-player')?.effort, 'hard');
+  assert.equal(lookupModule('@notifee/react-native')?.effort, 'medium');
+  assert.equal(lookupModule('left-pad'), undefined);
 });
